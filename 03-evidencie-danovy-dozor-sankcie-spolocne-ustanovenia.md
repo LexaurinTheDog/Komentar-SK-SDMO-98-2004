@@ -242,7 +242,7 @@ Ustanovenie § 39 dopĺňa evidenčné povinnosti ďalších subjektov, pri ktor
 
 **Odsek 1** ukladá registrovanému odosielateľovi (§ 26) viesť evidenciu **prijatého** oleja (pri dovoze) a oleja **odoslaného v pozastavení dane**. Keďže registrovaný odosielateľ olej neskladuje, evidencia slúži najmä na prepojenie colného konania pri dovoze s elektronickými dokumentmi o odoslaní.
 
-**Odsek 2** ukladá zahraničnému **odosielateľovi v zásielkovom obchode** (§ 34) viesť evidenciu oleja odoslaného do iného členského štátu – v slovenskom kontexte ide predovšetkým o slovenské osoby, ktoré zdanený olej zasielajú do iných členských štátov (§ 34 ods. 10).
+**Odsek 2** ukladá **odosielateľovi (dodávateľovi), ktorý uskutočňuje zásielkový obchod**, viesť evidenciu oleja odoslaného do iného členského štátu. Keďže ide o olej odosielaný z daňového územia, povinnosť dopadá na osoby, ktoré zdanený olej zasielajú zo Slovenska do iných členských štátov (§ 34 ods. 10); zahraničného dodávateľa pri dodávkach na Slovensko (§ 34 ods. 1 a 2) tento odsek výslovne nezaväzuje.
 
 **Odsek 3** ukladá **splnomocnencovi pre zásielkový obchod** (§ 34 ods. 6) viesť evidenciu prijatého a vydaného oleja. Splnomocnenec plní povinnosti zahraničného dodávateľa voči Colnému úradu Bratislava, a preto musí mať prehľad o konkrétnych dodávkach.
 
